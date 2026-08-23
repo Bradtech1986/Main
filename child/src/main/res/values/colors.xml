@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#9E9E9E</color>
+    <color name="primary">#607D8B</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="background">#FAFAFA</color>
+    <color name="flagged_row">#FFCDD2</color>
+</resources>

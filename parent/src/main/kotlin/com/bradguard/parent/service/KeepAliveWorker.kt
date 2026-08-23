@@ -1,0 +1,31 @@
+package com.bradguard.parent.service
+
+import android.content.Context
+import android.content.Intent
+import androidx.core.content.ContextCompat
+import androidx.work.CoroutineWorker
+import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.PeriodicWorkRequestBuilder
+import androidx.work.WorkManager
+import androidx.work.WorkerParameters
+import java.util.concurrent.TimeUnit
+
+/** Safety net for OEM battery managers that kill the foreground service - nudges it back up every 15 minutes. */
+class KeepAliveWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
+
+    override suspend fun doWork(): Result {
+        val appContext = applicationContext
+        ContextCompat.startForegroundService(appContext, Intent(appContext, ParentForegroundService::class.java))
+        return Result.success()
+    }
+
+    companion object {
+        private const val UNIQUE_NAME = "bradguard_parent_keep_alive"
+
+        fun schedule(context: Context) {
+            val request = PeriodicWorkRequestBuilder<KeepAliveWorker>(15, TimeUnit.MINUTES).build()
+            WorkManager.getInstance(context)
+                .enqueueUniquePeriodicWork(UNIQUE_NAME, ExistingPeriodicWorkPolicy.KEEP, request)
+        }
+    }
+}

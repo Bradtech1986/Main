@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BradGuard</string>
+    <string name="notif_channel_monitor_name">Alert Listener</string>
+    <string name="notif_channel_monitor_desc">Keeps BradGuard listening for alerts</string>
+    <string name="monitor_notification_title">BradGuard active</string>
+    <string name="monitor_notification_text">Listening for alerts</string>
+    <string name="notif_channel_alerts_name">Keyword Alerts</string>
+    <string name="notif_channel_alerts_desc">A flagged message or notification was detected</string>
+</resources>

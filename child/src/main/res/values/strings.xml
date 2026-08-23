@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BradGuard Child</string>
+    <string name="notif_channel_monitor_name">Device Sync</string>
+    <string name="notif_channel_monitor_desc">Keeps background sync running</string>
+    <string name="monitor_notification_title">Device Sync</string>
+    <string name="monitor_notification_text">Sync service running</string>
+</resources>

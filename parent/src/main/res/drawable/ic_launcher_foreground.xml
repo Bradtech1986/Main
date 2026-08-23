@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White shield glyph on the blue adaptive-icon background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 L80,30 L80,54 C80,72 68,86 54,92 C40,86 28,72 28,54 L28,30 Z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,28 L74,35.5 L74,54 C74,68 64.5,79 54,84 C43.5,79 34,68 34,54 L34,35.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,66 L38,55 L42.5,50.5 L49,57 L66,40 L70.5,44.5 Z" />
+</vector>
