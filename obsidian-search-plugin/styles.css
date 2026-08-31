@@ -1,0 +1,38 @@
+.vault-search-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vault-search-input {
+  width: 100%;
+  min-height: 4.5rem;
+  resize: vertical;
+  font: inherit;
+}
+
+.vault-search-button-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.vault-search-warning {
+  color: var(--text-warning);
+}
+
+.vault-search-status {
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+
+.vault-search-answer {
+  white-space: pre-wrap;
+  line-height: 1.45;
+}
+
+.vault-search-sources {
+  font-size: 0.8em;
+  color: var(--text-muted);
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 0.4rem;
+}

@@ -19,3 +19,6 @@ __pycache__/
 .venv/
 venv/
 
+
+# Node (obsidian-search-plugin)
+node_modules/

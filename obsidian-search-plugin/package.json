@@ -1,0 +1,21 @@
+{
+  "name": "vault-search-ai",
+  "version": "1.0.0",
+  "description": "Ask natural-language questions about your Obsidian vault, answered by Claude with citations.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.19.0",
+    "obsidian": "^1.4.11",
+    "tslib": "^2.6.0",
+    "typescript": "^5.3.0"
+  }
+}
