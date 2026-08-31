@@ -11,3 +11,11 @@ captures/
 *.aab
 *.jks
 *.keystore
+
+# Python (obsidian-search)
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
