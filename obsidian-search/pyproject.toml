@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obsidian-search"
+version = "0.1.0"
+description = "Search an Obsidian vault and answer questions about it with Claude."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=1.0"]
+
+[project.scripts]
+obsidian-search = "obsidian_search.cli:main"
+obsidian-search-server = "obsidian_search.server:main"
+
+[tool.setuptools.packages.find]
+include = ["obsidian_search*"]

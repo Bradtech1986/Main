@@ -1,0 +1,9 @@
+{
+  "id": "vault-search-ai",
+  "name": "Vault Search (Ask Claude)",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Ask natural-language questions about your vault, answered by Claude with citations to your notes. Works on desktop and mobile.",
+  "author": "Brad Fuller",
+  "isDesktopOnly": false
+}
