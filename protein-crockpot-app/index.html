@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>High-Protein Crock Pot</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>High-Protein Crock Pot</h1>
+      <p class="tagline">30+ cheap, low-ingredient, high-protein slow cooker meals. Pick your meals, get a shopping list.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filter and sort recipes">
+      <div class="control-group">
+        <label for="search">Search</label>
+        <input id="search" type="search" placeholder="Recipe or ingredient..." />
+      </div>
+
+      <div class="control-group">
+        <label for="cuisine-filter">Cuisine</label>
+        <select id="cuisine-filter">
+          <option value="all">All cuisines</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="sort-by">Sort by</label>
+        <select id="sort-by">
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="cuisine">Cuisine (A-Z)</option>
+          <option value="protein-desc">Protein: High to Low</option>
+          <option value="name">Name (A-Z)</option>
+        </select>
+      </div>
+
+      <div class="control-group diet-chips" role="group" aria-label="Diet filters">
+        <span class="chip-label">Diet</span>
+        <button type="button" class="chip" data-diet="vegetarian">Vegetarian</button>
+        <button type="button" class="chip" data-diet="vegan">Vegan</button>
+        <button type="button" class="chip" data-diet="pescatarian">Pescatarian</button>
+      </div>
+    </section>
+
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+
+    <section id="recipe-grid" class="recipe-grid" aria-label="Recipes"></section>
+  </main>
+
+  <div class="selection-bar" id="selection-bar" hidden>
+    <span id="selection-count">0 meals selected</span>
+    <span id="selection-cost"></span>
+    <div class="selection-actions">
+      <button type="button" id="view-grocery-list" class="btn btn-primary">View Grocery List</button>
+      <button type="button" id="clear-selection" class="btn btn-secondary">Clear</button>
+    </div>
+  </div>
+
+  <!-- Recipe detail modal -->
+  <div id="recipe-modal" class="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Grocery list modal -->
+  <div id="grocery-modal" class="modal-overlay" hidden>
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="grocery-title">
+      <button type="button" class="modal-close" id="grocery-close" aria-label="Close">&times;</button>
+      <div id="grocery-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      Prices are rough U.S. national-average estimates for a full package/can/jar of each item, not a live quote &mdash;
+      they will vary by region, store, and brand, so use them for relative comparison and rough planning, not as an
+      exact total. Protein grams are rounded estimates based on typical nutrient values for the main ingredients.
+      Always double-check nutrition against your own tracking if it matters for a medical or dietary need.
+    </p>
+  </footer>
+
+  <script src="js/recipes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
