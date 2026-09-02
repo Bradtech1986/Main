@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A simple crockpot glyph: oval lid knob, pot body, two side handles. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,32 L60,32 L60,38 L48,38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,40 L78,40 C80.2,40 82,41.8 82,44 C82,46.2 80.2,48 78,48 L30,48 C27.8,48 26,46.2 26,44 C26,41.8 27.8,40 30,40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,52 L26,52 L26,64 L16,64 C13.8,64 12,62.2 12,60 L12,56 C12,53.8 13.8,52 16,52 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,52 L92,52 C94.2,52 96,53.8 96,56 L96,60 C96,62.2 94.2,64 92,64 L82,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,52 L86,52 L82,80 C81.4,84.4 77.6,88 73,88 L35,88 C30.4,88 26.6,84.4 26,80 Z" />
+</vector>

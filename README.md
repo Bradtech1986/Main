@@ -3,6 +3,10 @@
 Two Android apps that talk to each other **only** over your private Tailscale
 network — no cloud relay, no subscriptions, no external server.
 
+> This repo also contains **Crockpot Planner**, an unrelated standalone
+> meal-planning app in `mealplanner/` - see [`mealplanner/README.md`](mealplanner/README.md).
+> It shares this Gradle project for convenience only.
+
 - **BradGuard Child** — sideloaded on the monitored device. Captures SMS,
   watches other apps' notifications for flagged content, runs a local kill
   switch, and pushes alerts/summaries to the parent devices.

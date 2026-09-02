@@ -19,3 +19,4 @@ rootProject.name = "BradGuard"
 include(":common")
 include(":child")
 include(":parent")
+include(":mealplanner")
